@@ -1,0 +1,44 @@
+<%layout("layouts/boilerplate")%>
+
+<form method="POST" action="/signup"   novalidate class="needs-validation">
+<div class="row ">
+        <div class="col-5 offset-2">
+            <h2 class="mb-3 mt-2"> SignUp </h2>
+             <div class="mb-3">
+
+                <label for="username" class="form-label">Username</label>
+                <input name="username"  type="text" class="form-control" required >
+                <div class="invalid-feedback">Please enter a username.</div>  
+                <div class="valid-feedback">Looks good! </div>
+
+             </div>
+             <div class="mb-3">
+
+                  <label for="email" class="form-label">Email</label>
+                  <input name="email"  type="text" class="form-control" required >
+                  <div class="invalid-feedback">Please enter a email.</div>  
+                  <div class="valid-feedback">Looks good! </div>
+
+             </div>
+
+             <div class="mb-3">
+
+                  <label for="password" class="form-label">Password</label>
+                  <input name="password"  type="text" class="form-control" required >
+                  
+
+             </div>
+
+             <button class="btn btn-primary">SignUp</button>
+
+
+
+ 
+          
+
+
+
+        </div>
+</div>
+
+</form>

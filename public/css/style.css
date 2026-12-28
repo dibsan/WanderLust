@@ -1,0 +1,117 @@
+body{
+    background-color:white;
+    color:black;
+    font-family: "Plus Jakarta Sans", sans-serif !important;
+    display:flex;
+    flex-direction: column;
+    min-height: 100vh;
+
+}
+.container{
+    flex:1;
+}
+
+
+.fa-feather{
+    color:red;
+    font-size:2rem;
+
+}
+
+.navbar{
+    height:5 rem;
+    background-color:white;
+
+}
+
+.nav-link{
+    color:black !important;
+    font-size:15px;
+}
+
+.footer{
+    background-color:white;
+
+}
+
+.link{
+
+    text-decoration:none;
+}
+
+.listing-card{
+
+    background-color: white;
+    color:black;
+
+    border:none  !important;
+    margin:20px;
+
+    
+}
+
+.card-img-top{
+
+    border-radius:1.1rem !important;
+    width:100% !important;
+    object-fit:cover !important;
+
+}
+
+
+.card-body{
+    padding:1.2 !important;
+}
+
+.card-text p{
+
+    font-weight:200 !important;
+    color:black !important;
+}
+
+
+.card-img-overlay{
+opacity:0;
+
+}
+
+.card-img-overlay:hover{
+
+    opacity:0.2;
+    background-color: white;
+}
+
+
+.btn-primary{
+
+    background-color: red !important;
+    border:none !important;
+}
+
+.btn:hover{
+    background-color: white !important;
+    opacity:0.2;
+    color:black !important;
+}
+
+.nav-item:hover{
+
+
+    opacity:0.1;
+    color:red !important;
+
+
+}
+
+.show-img{
+    height:30vh;
+}
+.button{
+    display: flex;
+}
+#map{
+
+    height:450px;
+    width: 120vh;
+    
+}

@@ -1,0 +1,69 @@
+
+
+<%layout("layouts/boilerplate")%>
+<body><br><br>
+    <h1 class="offset-2">Be Seller  </h1>
+    <br>
+    <form method="POST" action="/listings/"   novalidate class="needs-validation"  enctype="multipart/form-data">
+<div class="row ">
+        <div class="col-5 offset-2">
+         <div class="mb-3">
+            <label for="title" class="form-label">Title</label>
+            <input name="listing[title]" placeholder="Enter Title" type="text" class="form-control" required >
+            <div class="invalid-feedback">Please enter a title.</div>  
+            <div class="valid-feedback">Looks good! </div>
+        </div>
+        <div class="mb-3">
+             <label for="description" class="form-label">Description</label>
+             <textarea name="listing[description]" class="form-control" placeholder="Write Description" required></textarea>
+             <div class="invalid-feedback">Please enter a Description.</div>  
+             <div class="valid-feedback">Looks good! </div>
+        </div>
+        <div class="mb-3">
+              <label for="image" class="form-label">Image</label>
+              <input name="listing[image]" class="form-control" type="file" required>
+        </div>
+        <div class="mb-3">
+             <label for="price" class="form-label">Price</label>
+              <input name="listing[price]" class="form-control" placeholder=" Price" type="number" required>
+        </div>
+        <div class="mb-3">
+                <label for="country" class="form-label">Country</label>
+                <input name="listing[country]" class="form-control" placeholder="Country" type="text" required>
+        </div>
+        <div class="mb-3">
+              <label for="location" class="form-label">Location</label>
+             <input name="listing[location]"class="form-control" placeholder=" Location" type="text" required>
+        </div>
+        <br>
+        <button class="btn btn-primary ">Add </button>
+    </div>
+</div>
+</form> 
+
+
+<script>
+(() => {
+    'use strict'
+
+    const forms = document.querySelectorAll('.needs-validation')
+
+    Array.from(forms).forEach(form => {
+        form.addEventListener('submit', event => {
+
+            if (!form.checkValidity()) {
+                event.preventDefault()
+                event.stopPropagation()
+            }
+
+            form.classList.add('was-validated')
+
+        }, false)
+    })
+})()
+
+</script>
+
+
+
+</body>

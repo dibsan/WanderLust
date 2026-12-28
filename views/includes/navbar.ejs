@@ -1,0 +1,111 @@
+<!-- <nav class="navbar md:navbar-expand bg-1 sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/"></a>
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <div class="drawer-body mb-2 md:mb-0">
+        <ul class="nav navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="/">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/listings">Places</a>
+          </li>
+          <li class="nav-item">
+            <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
+              Menu
+            </button>
+            <div class="menu">
+              <a class="menu-item" href="/listings/new">Be Seller</a>
+              <a class="menu-item" href="#">Another action</a>
+              <hr class="menu-divider">
+              <a class="menu-item" href="#">Something else here</a>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+          </li>
+        </ul>
+        <form class="hstack gap-2" role="search">
+          <input class="form-control" type="search" placeholder="Search" aria-label="Search"/>
+          <button class="btn-solid btn-icon theme-secondary" type="submit">
+            <svg class="bi" width="16" height="16"><use href="#search" /></svg>
+          </button>
+        </form>
+      </div>
+    </dialog>
+  </div>
+</nav>
+ -->
+
+<style>
+    .btn-search{
+      background-color: #fe424d;
+      color:white;
+      border-radius: 25px;
+      padding: 0 1rem 0 1rem;
+    }
+    .btn-search:hover{
+      background-color: #fe424d;
+      color: white;
+    }
+
+    .search-inp{
+
+      border-radius:25px;
+      padding: 0.5rem 3rem 0.5rem 3rem;
+      font-size: 1rem;
+
+
+    }
+</style>
+
+<nav class="navbar navbar-expand-lg  sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/"><i class="fa-solid fa-feather"></i></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        
+        <li class="nav-item">
+          <a class="nav-link" href="/listings"><b>Places</b></a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="/listings/new"><b>Be Seller</b></a>
+        </li>   
+        
+      </ul>
+
+
+       <form class="d-flex " role="search">
+           <input class="form-control me-2 search-inp" type="search" placeholder="Search Destination" aria-label="Search"/>
+           <button class="btn btn-search" type="submit">Search</button>
+       </form>
+
+       <ul class="navbar-nav me-0 mb-2 mb-lg-0 ms-auto pe-0" >
+         
+     <%if(!Usercheck){%>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="/signup"><b>Signup</b></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/login"><b>Login</b></a>
+        </li>
+    <%}%>
+    <%if(Usercheck){%>
+         <li class="nav-item">
+          <a class="nav-link" href="/logout"><b>Logout</b></a>
+        </li>   
+    <%}%>
+      </ul>
+  </div>
+</nav>
